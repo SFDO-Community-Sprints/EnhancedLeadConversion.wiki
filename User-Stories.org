@@ -2,8 +2,6 @@ As a Salesforce User, I would like to select whether lead fields map to a househ
 
 As a Salesforce Admin, I would like the ability to limit access to specific buttons and drop-downs in the lead conversion page based on a User profile, so that some users are not required to make selections.
 
-* https://salesforce.stackexchange.com/questions/56307/replicating-the-convert-lead-button
-
 As a Salesforce User, I would like to select the Opportunity record type when converting a lead, so I can ensure that the proper Opportunity record type is created.
 
 
