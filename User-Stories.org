@@ -7,6 +7,9 @@ As a Salesforce User, I would like to only see the "Account Mapping Selection" f
 As a Salesforce Admin, I would like the ability to limit access to specific buttons and drop-downs in the Lead conversion page based on a User Profile so that /some Users are not required to make selections/.
 
 *** Opportunity Functionality 
+
+As a Salesforce Admin, I would like the "Do Not Create a New Opportunity Upon Conversion" checkbox to read "Create a New Opportunity Upon Conversion" so it is less confusing to users.
+
 As a Salesforce User, I would like to only see the "Opportunity Account" field on the Lead conversion page when the "Create a New Opportunity Upon Conversion" checkbox is checked so I only see necessary fields when converting a Lead.
 
 As a Salesforce User, I would like to only see the "Opportunity Record Type" field on the Lead conversion page when the "Create a New Opportunity Upon Conversion" checkbox is checked so I only see necessary fields when converting a Lead.
