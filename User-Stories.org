@@ -1,12 +1,12 @@
-*** Conversion Assignment***
+*** Conversion Assignment
 As a Salesforce User, I would like to select whether Lead fields map to a Household Account or an Affiliated Account when converting a Lead so I can ensure that the /data lands in the proper record/.
 
 As a Salesforce User, I would like to only see the "Account Mapping Selection" field on the Lead conversion page when the Affiliated Account field selection is "None" so I do not see irrelevant fields when converting a Lead.
 
-*** Security ***
+*** Security 
 As a Salesforce Admin, I would like the ability to limit access to specific buttons and drop-downs in the Lead conversion page based on a User Profile so that /some Users are not required to make selections/.
 
-*** Opportunity Functionality ***
+*** Opportunity Functionality 
 As a Salesforce User, I would like to only see the "Opportunity Account" field on the Lead conversion page when the "Create a New Opportunity Upon Conversion" checkbox is checked so I do not see irrelevant fields when converting a Lead.
 
 As a Salesforce User, I would like to only see the "Opportunity Record Type" field on the Lead conversion page when the "Create a New Opportunity Upon Conversion" checkbox is checked so I do not see irrelevant fields when converting a Lead.
